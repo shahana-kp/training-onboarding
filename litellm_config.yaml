@@ -1,0 +1,9 @@
+model_list:
+  - model_name: training-assistant
+    litellm_params:
+      model: azure/genailab-maas-gpt-4o-mini
+      api_base: os.environ/TCS_AI_API_BASE
+      api_key: os.environ/TCS_AI_API_KEY
+
+litellm_settings:
+  drop_params: true
