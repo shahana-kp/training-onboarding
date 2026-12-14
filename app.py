@@ -1,3 +1,4 @@
+
 import os
 import socket
 
@@ -8,10 +9,9 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return jsonify({
-        "hostname": socket.gethostname(),
-        "training_day": os.getenv("TRAINING_DAY", "not-set")
-    })
+    hostname = socket.gethostname()
+    training_day = os.getenv("TRAINING_DAY", "not-set")
+    return f"Hostname: {hostname}, Training Day: {training_day}"
 
 
 @app.route("/health")
