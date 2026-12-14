@@ -36,4 +36,4 @@ def check_input(user_input: str) -> tuple[bool, str]:
     if any(phrase in normalized_input for phrase in suspicious_phrases):
         return False, "Possible prompt injection detected."
 
-    return True, "Input is safe."
+    return True, "ok"
